@@ -1,0 +1,67 @@
+body {
+    font-family: sans-serif;
+    background-color: aliceblue;
+}
+
+header{
+    color:navy;
+    background-color:rgb(139, 218, 255);
+    padding:10px;
+    border:2px solid rgb(97, 103, 185);
+}
+
+nav a{
+    color:blue;
+    text-decoration:none;
+    background-color: lightskyblue;
+    padding:10px;
+    border-radius:10px;
+    margin:5px;
+}
+
+nav {
+    margin-top:20px;
+}
+
+main h1{
+    font-size:25px;
+    color:rgb(27, 27, 99);
+    text-align:center;
+    border:2px solid rgb(53, 124, 168);
+    background-color:rgb(179, 255, 251);
+}
+
+footer{
+    background-color: rgb(101, 224, 255);
+    padding:5px;
+}
+
+footer p{
+    background-color: rgb(206, 255, 239);
+    padding:5px;
+    color:rgb(10, 10, 88);
+}
+
+main{
+    padding:25px;
+}
+
+.product{
+    background-color: rgb(16, 195, 226);
+    padding: 25px;
+    border:10px solid rgb(55, 140, 209);
+    border-radius: 10px;
+}
+
+main h2{
+    background-color: rgb(123, 170, 240);
+    padding:10px;
+}
+
+main a{
+    text-decoration: none;
+    background-color: aquamarine;
+    color: rgb(52, 101, 238));
+    padding:10px;
+    border-radius:10px;
+}
